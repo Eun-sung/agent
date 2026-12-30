@@ -1,0 +1,469 @@
+{
+  "skills": {
+    "agentic-video-understanding": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "f3f918483d6d4a0d861139990d6dfae9ab0fd5cf46ec23ce4cd580597d45b1ed",
+      "installMode": "copy",
+      "skillPath": "agentic-video-understanding/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "ai-native-content-os": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "9a66490c8701077827f82194f1cdd21f4646f7efcf175ee42a881a59a1299d4d",
+      "installMode": "copy",
+      "skillPath": "content-os-portable-starter/skills/ai-native-content-os/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "ai-native-team-scoring": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "c5114e65396fd4aaa2b3c9e78cb9db941f7b4eaaedcd8483892dd28870bad6d0",
+      "installMode": "copy",
+      "skillPath": "ai-native-team-scoring/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "ai-visibility-and-ad-gap-snapshot": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "fae656308f4ba2872675ba3487db8ab020c5b4ec0f825aeaac26b92cd273d966",
+      "installMode": "copy",
+      "skillPath": "ai-visibility-and-ad-gap-snapshot/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "autoresearch": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "e9eff6bfb4543fea272e8ff43a3a0f72f991f05c52a286c133e2cbe11d3ee653",
+      "installMode": "copy",
+      "skillPath": "autoresearch/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "clickflow-seo-aeo-pipeline": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "b8a1893aa3ffd4776795ae8232b125c18926c525b14d49f460a6f34b9d402d71",
+      "installMode": "copy",
+      "skillPath": "content-os-portable-starter/skills/clickflow-seo-aeo-pipeline/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "client-expansion-audit": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "3cf13715019a571d6425a011e6aa8722c8a771a615e78d72292a80d192be39ff",
+      "installMode": "copy",
+      "skillPath": "client-expansion-audit/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "clone-site": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "6ea8b4d18ddbc948898e17eeb50e7780290eab1fb4d2a420ed682f87a0a882d9",
+      "installMode": "copy",
+      "skillPath": "clone-site/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "closed-loop-analytics-upgrade": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "e1ab810f370b6e300dfd396c84cc06344f35c58504b23d2491bd31e4de4a76b0",
+      "installMode": "copy",
+      "skillPath": "closed-loop-analytics-upgrade/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "commenter-talent-scan": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "428fc2620d11b7157fb186b3b15f10650632b5ce2d7646a4190bd1635a518fd1",
+      "installMode": "copy",
+      "skillPath": "commenter-talent-scan/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "content-eval": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "db3d7bc8cb1ce7b9431a03e8253a3395d8e17247856a9e5d70b478c8e83aa7a8",
+      "installMode": "copy",
+      "skillPath": "content-eval/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "content-internal-linking": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "faf3cc79bc6fb77d56690204637088c3a0390afe85aedaa7f91938546afb94cd",
+      "installMode": "copy",
+      "skillPath": "content-os-portable-starter/skills/content-internal-linking/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "content-ops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "5513c27ad0abd9ce6668c1e69fb05417eb42ff10828ff2d5a5eb659d9cac1b85",
+      "installMode": "copy",
+      "skillPath": "content-ops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "conversion-ops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "2d4edfc4515a44e4c13dbb657051970ff96ebee47361198f81599b438fa8116f",
+      "installMode": "copy",
+      "skillPath": "conversion-ops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "deck-generator": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "dc97ed3d6468aaae704076160581bf8bef1a3bc8db60a2c393834e1118d12138",
+      "installMode": "copy",
+      "skillPath": "deck-generator/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "event-research-follow-up": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "2dd1abdea172decbeabd3d6d2c34dd0afaee92ee3551f34f35765d1055fcda5e",
+      "installMode": "copy",
+      "skillPath": "event-research-follow-up/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "finance-ops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "f5ce4ac9c2587d0327a865b0431391e06854c2e3a84dd51612b4781480e5a18c",
+      "installMode": "copy",
+      "skillPath": "finance-ops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "growth-engine": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "7378f9574bdffe4ca38d9afc41b93583c01b957a41ffe0ab52b0dc51b7ec6935",
+      "installMode": "copy",
+      "skillPath": "growth-engine/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "growth-signal-charts": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "3b08977f58cc5ac0604993364238e8eef176af2ae0c469ec9b8530face896c24",
+      "installMode": "copy",
+      "skillPath": "growth-signal-charts/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "hook-steal-engine": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "a8eef72dde09c820becc2ab4e57864a279bf1388feacfb740843579c1aa5c473",
+      "installMode": "copy",
+      "skillPath": "hook-steal-engine/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "lead-dossier": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "514ca4481a425d139592cdb73d7e1b5eaf44ff13075524df2573479313a49a6e",
+      "installMode": "copy",
+      "skillPath": "lead-dossier/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "leveling-up-content-engine": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "da879dce845e50fad24e791c2a3a2f237697f2ae8f3132691c33e2224a3787ce",
+      "installMode": "copy",
+      "skillPath": "leveling-up-content-engine/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "loops-creator": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "8c2fe22e4b78d3df3ba1d084a012bec299153455a897623dcf36300813f5dfe4",
+      "installMode": "copy",
+      "skillPath": "content-os-portable-starter/skills/loops-creator/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "manychat-ig-lead-magnet": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "6d93cbf92a481c9c5c40956b4806995473fe3bb146b58bd15ee655968aefd7ed",
+      "installMode": "copy",
+      "skillPath": "manychat-ig-lead-magnet/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "monday-reel-ideas": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "2956b3045b0367e78d923ffbd1aa18715fe15da45d2d3ad1b357b3ac2592f841",
+      "installMode": "copy",
+      "skillPath": "monday-reel-ideas/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "net-new-video-editor": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "6449a95c6680059cbf0551da67514deb34aac57de0b15431f47ef23e1336c29c",
+      "installMode": "copy",
+      "skillPath": "net-new-video-editor/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "outbound-engine": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "94939a7001b3dc3ff9ba71cf211885c84cff21768a48456c79c70914d62d0dc4",
+      "installMode": "copy",
+      "skillPath": "outbound-engine/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "packaging-youtube-thumbnails": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "2413a0969e93e0ad5a81a37a4425ceaaa7297ff9a8392e9d8feb3e528107823d",
+      "installMode": "copy",
+      "skillPath": "packaging-youtube-thumbnails/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "page-gap-rebuild": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "a7d9fab31ad5b0a740185d9275d9a44974a16140b5e1eff54277ff6eb589efd3",
+      "installMode": "copy",
+      "skillPath": "page-gap-rebuild/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "personal-strategic-signal-intelligence": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "13f0e2c0f1f647504d943c851d9cdd7388b98cddb323bb0fbfe62365c02ab83a",
+      "installMode": "copy",
+      "skillPath": "personal-strategic-signal-intelligence/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "podcast-ops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "72f62544c19677a0fe4c35898224221b331fb39098f353d328501c7eccb71fac",
+      "installMode": "copy",
+      "skillPath": "podcast-ops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "proactive-helpfulness": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "5195cb119babd6839b23f543b49d356b60533bd6f142c81eb1b499051257f0e1",
+      "installMode": "copy",
+      "skillPath": "proactive-helpfulness/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "recruiting-boomerang": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "03ead7ff4de4b3ce66ee4df708c831da29c7ee81b11ac813602e2877b6288018",
+      "installMode": "copy",
+      "skillPath": "recruiting-boomerang/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "reimagine-work": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "e95cd01a40732211cc76ce8f32de49ba023044a2ec876d11054ee9c0a8974293",
+      "installMode": "copy",
+      "skillPath": "reimagine-work/skills/reimagine-work/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "relationship-intelligence": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "9756b65830fe1258102e278fd0eab39cdabbb40b048f9c7d9ceef89661febd9d",
+      "installMode": "copy",
+      "skillPath": "relationship-intelligence/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "revenue-intelligence": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "594d6fab754b8ea25bf00f8e2f09b9c6b6d700bf52fde01707207940a4c743fa",
+      "installMode": "copy",
+      "skillPath": "revenue-intelligence/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "rolling-cohort-optimization-loops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "668239e37037b1a0d328915a0dd5886c680dccdea962889ffa9fd676675152d9",
+      "installMode": "copy",
+      "skillPath": "content-os-portable-starter/skills/rolling-cohort-optimization-loops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "sales-pipeline": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "699a2442268cd16d54ee9d0abdd8a1ce2899c0984fd63c58224fb84d1bd95928",
+      "installMode": "copy",
+      "skillPath": "sales-pipeline/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "sales-playbook": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "c962184811cd4a7696c5b28298fa2e72ab063b63ddcbdb01b40cc9b13fab0112",
+      "installMode": "copy",
+      "skillPath": "sales-playbook/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "seo-ops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "3d16c50bd914f7e2e64c908118058d8bb2532695427310e4e53f849357647e5d",
+      "installMode": "copy",
+      "skillPath": "seo-ops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "short-form-pipeline": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "0c29fc10d5aedc7523033ec3600e0b5deb8a524f287022d011f8e29f605987b2",
+      "installMode": "copy",
+      "skillPath": "short-form-pipeline/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "shortform-format-library": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "f3af79ad8fe79b2edfbe01656da503b7c96fa4252433d9b970a31f5ac4c54366",
+      "installMode": "copy",
+      "skillPath": "shortform-format-library/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "shortform-idea-grill": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "52221c232b90c8b879558c7e82095f07cef1976c12235a3dcc30501093b0a742",
+      "installMode": "copy",
+      "skillPath": "shortform-idea-grill/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "shortform-production": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "f5556ffa4b3512b864c23c39baa43e9ac07d9c795c01cc1f06a879340fdb97e9",
+      "installMode": "copy",
+      "skillPath": "shortform-production/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "show-and-tell-video-slate": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "3c35ae22b63ccdc1e36ef4e11ddd9d82e219f76cccd998c773f38ace4361db8b",
+      "installMode": "copy",
+      "skillPath": "show-and-tell-video-slate/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "sidebar-prioritizer": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "bbbd1ffabedd8ab71ac9891083ec04e2bacb5fd52bad1082a8f7817ef24e2e68",
+      "installMode": "copy",
+      "skillPath": "sidebar-prioritizer/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "social-post-carousel": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "2f2a66e0171ddd2fcb089efc91ff1af2e064e08852eded243010663fb1e8a650",
+      "installMode": "copy",
+      "skillPath": "social-post-carousel/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "software-factory": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "3a9d18a1778dd2b1b29381d8cb1d68cb13f72e0e06f37a3f9d0a0b39fd4eef76",
+      "installMode": "copy",
+      "skillPath": "software-factory/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "team-deference-rigor-audit": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "6c1c4bbe149de7040d5de11570c46975778e6cc4520e5bbd745505b84c9ab02c",
+      "installMode": "copy",
+      "skillPath": "team-deference-rigor-audit/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "team-ops": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "2cc08de0d2f1aad4661889145b9e64e3eb7d553eef38745c4d7a066e70f9dc5f",
+      "installMode": "copy",
+      "skillPath": "team-ops/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "trial-reel-distribution": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "a926f25e04989c1671cc75a4654504f2e0d246a18f8c31e2aef8eb44c79cf0a1",
+      "installMode": "copy",
+      "skillPath": "trial-reel-distribution/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "video-analysis": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "21a65ec4a089ef82fd312398bf94f5679744b380b8d8e029d715d8f05a16a1c9",
+      "installMode": "copy",
+      "skillPath": "video-analysis/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "video-caption-generator": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "721aa21991cc00930bc33be7ee91acea1fa8c2413f61a3e369340f032360576e",
+      "installMode": "copy",
+      "skillPath": "video-caption-generator/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "video-clip-pipeline": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "084950d409f94e457291af774c030f46f87d9663fa34803f4a23ad896c1d4edf",
+      "installMode": "copy",
+      "skillPath": "video-clip-pipeline/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "video-content-engine": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "7da668e94805092239117fcc673b207118aa58f3fd5887c973816e05be0a934e",
+      "installMode": "copy",
+      "skillPath": "video-content-engine/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "x-longform-post": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "538c736c888f25f053f8e71d641af3dbaa8a62fe0d323650eeed2a75a4ab59c7",
+      "installMode": "copy",
+      "skillPath": "x-longform-post/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "yt-competitive-analysis": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "6bc6399089692bf5f900fa3dceb0de8593af69a4f5b332888e9db485994db095",
+      "installMode": "copy",
+      "skillPath": "yt-competitive-analysis/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    },
+    "yt-packaging-page": {
+      "commit": "962484b6efbc06c558c60eca53525778ed4a61a7",
+      "computedHash": "8c4ae6468fe12a192cdf5ec50ebfd03ec0d63166f42923d7d9348c2eec72b274",
+      "installMode": "copy",
+      "skillPath": "yt-packaging-page/SKILL.md",
+      "source": "ericosiu/ai-marketing-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
